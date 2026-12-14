@@ -1,20 +1,20 @@
 {
-  "total_prospects": 221000,
+  "total_prospects": 224000,
   "generated_today": 1000,
-  "last_updated": "2026-12-11T07:26:00+00:00",
-  "previous_count": 220000,
-  "file_location": "prospects/realtor_prospects_2026-12-11.json",
+  "last_updated": "2026-12-14T07:26:00+00:00",
+  "previous_count": 223000,
+  "file_location": "prospects/realtor_prospects_2026-12-14.json",
   "daily_target": 1000,
-  "streak_days": 219,
+  "streak_days": 222,
   "by_priority": {
-    "A": 88400,
-    "B": 77350,
-    "C": 55250
+    "A": 89600,
+    "B": 78400,
+    "C": 56000
   },
   "by_experience": {
-    "senior_6plus": 110501,
-    "mid_3to5": 55311,
-    "new_0to2": 55188
+    "senior_6plus": 112001,
+    "mid_3to5": 56061,
+    "new_0to2": 55938
   },
   "top_states": [
     "CA",
